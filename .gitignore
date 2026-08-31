@@ -1,0 +1,20 @@
+# Build outputs
+/build/
+/dist/
+/artifacts/
+/native/build/
+/tests/artifacts/
+/tests/split-app-manifest-validation/
+
+# Local research and scratch files
+/research/
+/assets/research/
+
+# Windows and editor noise
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+*.user
+*.suo
+*.log

@@ -1,0 +1,6 @@
+LIBRARY "ImageFlipShellExt"
+
+EXPORTS
+    DllCanUnloadNow    PRIVATE
+    DllGetClassObject PRIVATE
+
